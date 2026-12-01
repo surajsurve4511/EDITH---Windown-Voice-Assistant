@@ -1,0 +1,19 @@
+# Secrets & Credentials (NEVER COMMIT)
+*confidential*.py
+*apikey*.py
+.env
+.env.*
+
+# Python & Large Media
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.mp4
+
+# IDE & OS
+.vscode/
+.DS_Store
+
+New folder/api.py
+*api.py
